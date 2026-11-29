@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "418362050935",
+    "project_id": "minishop-v5",
+    "storage_bucket": "minishop-v5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418362050935:android:9955bdadf25cbbd301b972",
+        "android_client_info": {
+          "package_name": "com.example.mini_shop_v5"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "418362050935-rd9qgv0o3rj242n9uoa13koc6rphjviv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mini_shop_v5",
+            "certificate_hash": "19cf6c6a076f4c93420386a18386877afbcc60f7"
+          }
+        },
+        {
+          "client_id": "418362050935-169grkcrf52ddqq1j25liokrm7bp3tk4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-WHcjkqn1ni0gB4sdWPvQbs11wTACkOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "418362050935-169grkcrf52ddqq1j25liokrm7bp3tk4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
