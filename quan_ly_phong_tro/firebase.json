@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "quan-ly-phong-tro-8176a",
+          "appId": "1:139525689784:android:3c8abd72f924c3388f3f4d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "quan-ly-phong-tro-8176a",
+          "configurations": {
+            "android": "1:139525689784:android:3c8abd72f924c3388f3f4d"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "139525689784",
+    "project_id": "quan-ly-phong-tro-8176a",
+    "storage_bucket": "quan-ly-phong-tro-8176a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139525689784:android:3c8abd72f924c3388f3f4d",
+        "android_client_info": {
+          "package_name": "com.example.quan_ly_phong_tro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "139525689784-tu959fme9bdf3gp8o95siihskg8b4k6n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.quan_ly_phong_tro",
+            "certificate_hash": "19cf6c6a076f4c93420386a18386877afbcc60f7"
+          }
+        },
+        {
+          "client_id": "139525689784-dhp8oe8g6ejmkld16f16cmblneu8cv6h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARAdYFmRh99IfIOJDQPaL9jwCxyC9HXoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "139525689784-dhp8oe8g6ejmkld16f16cmblneu8cv6h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "139525689784-uvrofmqbgs1uth8049tj6qh2pbfbl6fn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.quanLyPhongTro"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
